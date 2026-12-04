@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Photo Review</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundleDisplayName</key><string>Photo Review</string>
+<key>CFBundleIdentifier</key><string>local.photoreview.mac</string>
+<key>CFBundleExecutable</key><string>PhotoReview</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>2.1</string>
+<key>CFBundleVersion</key><string>13</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSPhotoLibraryUsageDescription</key><string>Search your photos and add your selected images to a new review album.</string>
+<key>NSLocalNetworkUsageDescription</key><string>Connect to the GPU PC you choose to process photo previews over SSH.</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

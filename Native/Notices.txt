@@ -1,0 +1,5 @@
+Photo Review visual search uses paired Google SigLIP 2 Base Patch16-224 encoders, released under the Apache License 2.0. The bundled 8-bit ONNX conversion is from onnx-community/siglip2-base-patch16-224-ONNX, revision ba1f3b0843f24bc5417d38e19c37b287d719b2f4.
+Original model: https://huggingface.co/google/siglip2-base-patch16-224
+Conversion: https://huggingface.co/onnx-community/siglip2-base-patch16-224-ONNX
+SentencePiece 0.2.1 is distributed under Apache 2.0. The tokenizer and models operate locally. Microsoft ONNX Runtime 1.23.2 is distributed under MIT. The accompanying license files and runtime third-party notices are included in this directory.
+The Mac also bundles the Apache-2.0 SigLIP 2 Base Patch16-384 text encoder, ONNX revision 99f5d40afb5331b81eecee4bb02c360fbb9cdf8a, from https://huggingface.co/onnx-community/siglip2-base-patch16-384-ONNX. Both text checkpoints use the same SentencePiece tokenizer.

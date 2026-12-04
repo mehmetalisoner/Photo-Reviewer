@@ -1,0 +1,45 @@
+# macOS and local tool state
+.DS_Store
+._*
+xcuserdata/
+DerivedData/
+.swiftpm/
+.build/
+
+# Generated builds, dependency caches, and distribution bundles
+build/
+semantic-deps/
+module-cache/
+*.app/
+*.dSYM/
+*.zip
+*.onnx
+tokenizer.model
+
+# Local credentials and signing material
+.env
+.env.*
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+.netrc
+id_rsa
+id_ed25519
+
+# User photo libraries, selections, search history and recognition indexes
+*.photoslibrary/
+Chosen Photos/
+quick-searches.json
+visual-examples.json
+selection.json
+*.sqlite
+*.sqlite-*
+
+# Local GPU worker environment
+.venv/
+__pycache__/
+*.pyc
