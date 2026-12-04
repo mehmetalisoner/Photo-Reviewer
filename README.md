@@ -2,6 +2,8 @@
 
 A local Mac app for finding screenshots, school notes and memes, reviewing the results, and collecting selected photos in a new Apple Photos album. Requires macOS 14 or later.
 
+![Photo Review landing page showing the quick searches and options for connecting a Photos library](docs/images/landing-page.png)
+
 ## Start
 
 Run `./build.sh` (see **Build and verify** below), then unzip **build/Photo Review.zip** and open **Photo Review.app**. Choose Photos access inside the app. For iCloud Photos, use the Mac’s synced System Photo Library. The app searches accessible, non-hidden still-image assets, including Live Photos. The Photos library stays untouched until you confirm an album name and selection.
